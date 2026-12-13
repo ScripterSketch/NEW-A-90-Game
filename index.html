@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#171a2b">
+<title>R4NS0M — Web Edition</title>
+<style>
+:root { color-scheme:dark; --glass:rgba(20,24,42,.48); --line:rgba(255,255,255,.22); }
+* { box-sizing:border-box; }
+html,body { margin:0; width:100%; min-height:100%; overflow:hidden; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; color:#fff; }
+body {
+ background:
+ radial-gradient(ellipse at 18% 18%,rgba(255,255,255,.58) 0 1%,transparent 32%),
+ radial-gradient(ellipse at 80% 25%,rgba(255,255,255,.24) 0 2%,transparent 34%),
+ radial-gradient(ellipse at 65% 80%,rgba(109,163,255,.42),transparent 40%),
+ linear-gradient(145deg,#6e91bd 0%,#b5c8dc 35%,#647caa 68%,#293d68 100%);
+}
+.wallpaper { position:fixed; inset:0; overflow:hidden; }
+.wallpaper:before,.wallpaper:after { content:""; position:absolute; width:75vw;height:75vw;border-radius:48%;filter:blur(3px);opacity:.35;transform:rotate(-28deg); }
+.wallpaper:before { background:linear-gradient(130deg,#fff8,#6f9de0 55%,#263e78);left:-22vw;top:25vh; }
+.wallpaper:after { background:linear-gradient(130deg,#d8e9ff,#607fb4 55%,#182b59);right:-25vw;top:-18vh; }
+.status { position:relative;z-index:2;display:flex;justify-content:space-between;padding:12px 24px;font-size:14px;font-weight:650;text-shadow:0 1px 4px #26344f; }
+.home { position:relative;z-index:2;min-height:calc(100dvh - 48px);display:flex;flex-direction:column;padding:22px clamp(18px,5vw,64px) 24px; }
+.apps { display:grid;grid-template-columns:repeat(auto-fit,minmax(76px,1fr));gap:clamp(18px,4vh,34px) 14px;max-width:650px; }
+.app { border:0;background:none;color:white;display:flex;flex-direction:column;align-items:center;gap:8px;font:inherit;cursor:pointer;text-shadow:0 1px 4px #1b2945;min-width:0; }
+.icon { width:clamp(58px,9vw,76px);height:clamp(58px,9vw,76px);border-radius:19px;background:linear-gradient(145deg,#f8f8fa,#cbd0dc);box-shadow:0 7px 18px #15213c55,inset 0 1px 1px #fff;display:grid;place-items:center;overflow:hidden; }
+.icon img { width:100%;height:100%;object-fit:cover; }
+.glyph { font-size:34px;filter:drop-shadow(0 2px 2px #0004); }
+.app span:last-child { font-size:12px;font-weight:600; }
+.dock-wrap { margin-top:auto;display:flex;justify-content:center;padding-top:30px; }
+.dock { display:flex;gap:14px;padding:11px 16px;border:1px solid var(--line);border-radius:27px;background:rgba(238,244,255,.23);backdrop-filter:blur(24px);box-shadow:0 8px 28px #17274735; }
+.dock .icon { width:55px;height:55px;border-radius:15px; }
+.modal { position:fixed;z-index:5;inset:0;background:#050812a8;backdrop-filter:blur(12px);display:none;align-items:center;justify-content:center;padding:18px; }
+.modal.open { display:flex; }
+.window { width:min(720px,100%);min-height:300px;max-height:85dvh;overflow:auto;background:rgba(18,20,31,.96);border:1px solid #ffffff32;border-radius:22px;box-shadow:0 24px 80px #0009;padding:20px; }
+.window-head { display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff20;padding-bottom:12px;margin-bottom:18px; }
+.window h1 { font-size:20px;margin:0; }
+.close { border:0;border-radius:12px;background:#ffffff20;color:white;padding:8px 13px;font-size:16px;cursor:pointer; }
+.placeholder { min-height:210px;display:grid;place-items:center;text-align:center;color:#c7cbd7; }
+.placeholder img { max-width:min(230px,65%);max-height:180px;object-fit:contain;display:block;margin:0 auto 12px; }
+.note { color:#9da7bc;font-size:12px;text-align:center;margin:14px 0 0; }
+@media(max-width:480px) { .home{padding-top:28px}.apps{grid-template-columns:repeat(4,1fr);gap:25px 8px}.dock{gap:10px}.dock .icon{width:49px;height:49px} }
+</style>
+</head>
+<body>
+<div class="wallpaper"></div>
+<div class="status"><span id="clock">9:41</span><span>●●●　Wi-Fi　▰</span></div>
+<main class="home">
+  <section class="apps" aria-label="Home screen apps">
+    <button class="app" data-app="R4NS0M"><span class="icon"><img src="assets/images/ransom/ransom_stopsign.png" alt=""></span><span>R4NS0M</span></button>
+    <button class="app" data-app="Settings"><span class="icon"><img src="res/drawable/ic_options.png" alt=""></span><span>Settings</span></button>
+    <button class="app" data-app="Noise"><span class="icon"><img src="res/drawable/ic_noise.png" alt=""></span><span>Noise</span></button>
+    <button class="app" data-app="HIJACK"><span class="icon"><span class="glyph">📺</span></span><span>HIJACK</span></button>
+    <button class="app" data-app="Candy Ransom"><span class="icon"><span class="glyph">🍬</span></span><span>Candy Ransom</span></button>
+    <button class="app" data-app="Files"><span class="icon"><span class="glyph">📁</span></span><span>Files</span></button>
+  </section>
+  <div class="dock-wrap"><nav class="dock" aria-label="Dock">
+    <button class="app" data-app="R4NS0M"><span class="icon"><img src="assets/images/ransom/ransom_stopsign.png" alt=""></span></button>
+    <button class="app" data-app="Noise"><span class="icon"><img src="res/drawable/ic_noise.png" alt=""></span></button>
+    <button class="app" data-app="Settings"><span class="icon"><img src="res/drawable/ic_options.png" alt=""></span></button>
+  </nav></div>
+</main>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="windowTitle">
+  <section class="window">
+    <header class="window-head"><h1 id="windowTitle">App</h1><button class="close" id="close">Done</button></header>
+    <div class="placeholder" id="appContent"></div>
+    <p class="note">R4NS0M Web Edition · 1.5.0 asset reference</p>
+  </section>
+</div>
+<script>
+const modal=document.getElementById('modal'), title=document.getElementById('windowTitle'), content=document.getElementById('appContent');
+const appInfo={
+ 'R4NS0M': ['assets/images/ransom/ransom_idle.png','Original Ransom encounter — web port shell'],
+ 'Settings': ['res/drawable/ic_options.png','Settings interface will be recreated from the original configuration.'],
+ 'Noise': ['assets/images/noise/tv_on.gif','Noise encounter — original TV assets loaded.'],
+ 'HIJACK': ['assets/images/noise/tv_hijacked.gif','HIJACK — original hijacked TV animation loaded.'],
+ 'Candy Ransom': ['assets/images/candies/candy_1.png','Candy Ransom — original candy assets loaded.'],
+ 'Files': ['assets/images/files/files_window_main.png','Fake Files app — original window artwork loaded.']
+};
+document.querySelectorAll('[data-app]').forEach(btn=>btn.addEventListener('click',()=>{
+ const name=btn.dataset.app, info=appInfo[name]; title.textContent=name;
+ content.innerHTML=`<div><img src="${info[0]}" alt=""><div>${info[1]}</div></div>`;
+ modal.classList.add('open');
+}));
+document.getElementById('close').addEventListener('click',()=>modal.classList.remove('open'));
+modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open')});
+function updateClock(){document.getElementById('clock').textContent=new Intl.DateTimeFormat([], {hour:'numeric',minute:'2-digit'}).format(new Date())}
+updateClock(); setInterval(updateClock,30000);
+</script>
+</body>
+</html>
