@@ -1,0 +1,130 @@
+{
+  "ransom_start1": {
+    "path": "voicelines/ransom/ransom_voice_start1.ogg",
+    "speaker": "Ransom",
+    "color": "FF0000",
+    "transcript": "Your files have been encrypted.",
+    "length": 3.5,
+    "priority": 4
+  },
+  "ransom_start2": {
+    "path": "voicelines/ransom/ransom_voice_start2.ogg",
+    "speaker": "Ransom",
+    "color": "FF0000",
+    "transcript": "Failure to pay this ransom will result in catastrophic failure.",
+    "length": 8.5,
+    "priority": 4
+  },
+  "ransom_warn1": {
+    "path": "voicelines/ransom/ransom_voice_warn1.ogg",
+    "speaker": "Ransom",
+    "color": "FF0000",
+    "transcript": "Deadlines are final.",
+    "length": 3.5,
+    "priority": 2
+  },
+  "ransom_warn2": {
+    "path": "voicelines/ransom/ransom_voice_warn2.ogg",
+    "speaker": "Ransom",
+    "color": "FF0000",
+    "transcript": "Pay up.",
+    "length": 1.5,
+    "priority": 2
+  },
+  "ransom_warn3": {
+    "path": "voicelines/ransom/ransom_voice_warn3.ogg",
+    "speaker": "Ransom",
+    "color": "FF0000",
+    "transcript": "Time's running out.",
+    "length": 1.5,
+    "priority": 3
+  },
+  "ransom_warn4": {
+    "path": "voicelines/ransom/ransom_voice_warn4.ogg",
+    "speaker": "Ransom",
+    "color": "FF0000",
+    "transcript": "Time is ticking.",
+    "length": 3.5,
+    "priority": 3
+  },
+  "ransom_laugh": {
+    "path": "voicelines/ransom/ransom_voice_laugh.ogg",
+    "speaker": "Ransom",
+    "color": "FF0000",
+    "transcript": "[Laugh]",
+    "length": 2.5,
+    "priority": 6
+  },
+  "ransom_countdown": {
+    "path": "voicelines/ransom/ransom_voice_countdown.ogg",
+    "speaker": "Ransom",
+    "color": "FF0000",
+    "transcript": "10, 9, 8, 7, 6,...",
+    "length": 10.5,
+    "priority": 5
+  },
+  "ransom_gameover": {
+    "path": "voicelines/ransom/ransom_voice_gameover.ogg",
+    "speaker": "Ransom",
+    "color": "FF0000",
+    "transcript": "Your files are MINE!",
+    "length": 3.5,
+    "priority": 6
+  },
+  "a-90_gameover": {
+    "path": "voicelines/ransom/ransom_voice_gameover.ogg",
+    "speaker": "A-90",
+    "color": "FF0000",
+    "transcript": "Your files are MINE!",
+    "length": 3.5,
+    "priority": 6
+  },
+  "hijack_start1": {
+    "path": "voicelines/hijack/hijack_voice_start1.ogg",
+    "speaker": "Hijack",
+    "color": "FF0000",
+    "transcript": "What do you think you're doing?",
+    "length": 3.5,
+    "priority": 2
+  },
+  "hijack_start2": {
+    "path": "voicelines/hijack/hijack_voice_start2.ogg",
+    "speaker": "Hijack",
+    "color": "FF0000",
+    "transcript": "You know you're not supposed to see that.",
+    "length": 4.5,
+    "priority": 2
+  },
+  "hijack_threat1": {
+    "path": "voicelines/hijack/hijack_voice_threat1.ogg",
+    "speaker": "Hijack",
+    "color": "FF0000",
+    "transcript": "COME HERE.",
+    "length": 1.5,
+    "priority": 1
+  },
+  "hijack_threat2": {
+    "path": "voicelines/hijack/hijack_voice_threat2.ogg",
+    "speaker": "Hijack",
+    "color": "FF0000",
+    "transcript": "COME BACK HERE.",
+    "length": 2.5,
+    "priority": 1
+  },
+  "hijack_threat3": {
+    "path": "voicelines/hijack/hijack_voice_threat3.ogg",
+    "speaker": "Hijack",
+    "color": "FF0000",
+    "transcript": "You know the price.",
+    "length": 3.5,
+    "priority": 1
+  },
+  "hijack_threat4": {
+    "path": "voicelines/hijack/hijack_voice_threat4.ogg",
+    "speaker": "Hijack",
+    "color": "FF0000",
+    "transcript": "Your file will be MINE!",
+    "length": 3.5,
+    "priority": 1
+  }
+}

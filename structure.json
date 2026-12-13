@@ -1,0 +1,141 @@
+{
+  "folders": {
+    "Root": {
+      "parent": null,
+      "items": [
+        {"type": "mainfolder", "name": ".SELF", "target": "SELF", "icon": "glitch"},
+        {"type": "mainfolder", "name": "R4NS0M"},
+        {"type": "mainfolder", "name": "Noise"},
+        {"type": "folder", "name": "Personal"},
+        {"type": "readme", "name": "stats.json", "size": "0.5kB"},
+        {"type": "readme", "name": "README.md", "size": "1.2kB"},
+        {"type": "app", "name": "R4NS0M.exe", "size": "15MB", "action": "launch"},
+        {"type": "app", "name": "Noise.exe", "size": "15MB", "action": "launch", "activity": "NoiseActivity"}
+      ]
+    },
+
+    "R4NS0M": {
+      "parent": "Root",
+      "items": [
+        {"type": "folder", "name": "Behaviors", "target": "R4NS0M_Behaviors"},
+        {"type": "folder", "name": "Environment", "target": "R4NS0M_Environment"},
+        {"type": "app", "name": "reset.exe", "size": "1.5MB", "action": "reset"}
+      ]
+    },
+
+    "Noise": {
+      "parent": "Root",
+      "items": [
+        {"type": "folder", "name": "Environment", "target": "N01SE_Environment"},
+        {"type": "folder", "name": "Behaviors", "target": "N01SE_Behaviors"},
+        {"type": "app", "name": "reset.exe", "size": "1.5MB", "action": "reset"}
+      ]
+    },
+
+    "R4NS0M_Behaviors": {
+      "parent": "R4NS0M",
+      "name": "Behaviors",
+      "items": [
+        {"type": "setting", "name": "required_amount.R4NS0M", "prefKey": "require_amount", "fallbackVal": 500, "size": "0.2kB", "min": 1, "max": 9999, "description": "Amount of coins required to pay Ransom.", "unlock": "ransom_win", "icon": "ransom"},
+        {"type": "setting", "name": "time_limit.R4NS0M", "prefKey": "start_time_sec", "fallbackVal": 90, "size": "0.2kB", "min": 5, "max": 90, "description": "Time to find coins before Ransom attacks (Seconds).", "unlock": "ransom_win", "icon": "ransom"},
+        {"type": "setting", "name": "spawn_automatically.R4NS0M", "prefKey": "spawn_automatically", "fallbackVal": "off", "size": "0.2kB", "description": "[OFF]: Spawn instantly on open. [ON,ONCE]: Spawn Ransom/A-90 after random delay.", "icon": "ransom"},
+        {"type": "setting", "name": "always_start.R4NS0M", "prefKey": "always_start", "fallbackVal": false, "size": "0.2kB", "description": "Ransom will always attack, even if you don't move.", "icon": "ransom"},
+        {"type": "setting", "name": "min_spawn_delay.R4NS0M", "prefKey": "min_spawn_sec", "fallbackVal": 1, "size": "0.2kB", "min": 1, "max": 43200, "description": "Minimum delay (in seconds) for Ransom/A-90 to spawn randomly.", "icon": "ransom"},
+        {"type": "setting", "name": "max_spawn_delay.R4NS0M", "prefKey": "max_spawn_sec", "fallbackVal": 60, "size": "0.2kB", "min": 5, "max": 86400, "description": "Maximum delay (in seconds) for Ransom/A-90 to spawn randomly.", "icon": "ransom"},
+        {"type": "setting", "name": "a-90_mode.R4NS0M", "prefKey": "a-90_mode", "fallbackVal": "off", "size": "0.2kB", "description": "Replaces the Ransom with A-90.", "unlock": "ransom_win", "icon": "ransom"},
+        {"type": "setting", "name": "voice_acting.R4NS0M", "prefKey": "voice_acting", "fallbackVal": false, "size": "0.2kB", "description": "Toggle Ransom voice acting.", "unlock": "any_item_used_except_cd"}
+      ]
+    },
+
+    "R4NS0M_Environment": {
+      "parent": "R4NS0M",
+      "name": "Environment",
+      "items": [
+        {"type": "setting", "name": "coin_spawn_rate.R4NS0M", "prefKey": "coin_spawn_rate", "fallbackVal": 75, "size": "0.2kB", "min": 1, "max": 100, "description": "Coins spawn-rate during gameplay.", "unlock": "total_coins_1500", "icon": "ransom"},
+        {"type": "setting", "name": "crucifix_chance.R4NS0M", "prefKey": "base_crucifix_chance", "fallbackVal": 1.0, "size": "0.2kB", "min": 0, "max": 100, "description": "Chance to spawn a crucifix during gameplay.", "unlock": "crucifix_used", "icon": "ransom"},
+        {"type": "setting", "name": "honeypot_chance.R4NS0M", "prefKey": "base_honeypot_chance", "fallbackVal": 3.0, "size": "0.2kB", "min": 0, "max": 100, "description": "Chance to spawn a honeypot during gameplay.", "unlock": "honeypot_used", "icon": "ransom"},
+        {"type": "setting", "name": "coinroll_chance.R4NS0M", "prefKey": "base_coinroll_chance", "fallbackVal": 5.0, "size": "0.2kB", "min": 0, "max": 100, "description": "Chance to spawn a coinroll during gameplay.", "unlock": "coinroll_used", "icon": "ransom"},
+        {"type": "setting", "name": "pizza_chance.R4NS0M", "prefKey": "base_pizza_chance", "fallbackVal": 0.0, "size": "0.2kB", "min": 0, "max": 100, "description": "Chance to spawn a pizza during gameplay.", "unlock": "ransom_noise_hijack_win", "icon": "ransom"},
+        {"type": "setting", "name": "gweensoda_chance.R4NS0M", "prefKey": "base_gweensoda_chance", "fallbackVal": 0.0, "size": "0.2kB", "min": 0, "max": 100, "description": "Chance to spawn a gweensoda during gameplay.", "unlock": "ransom_noise_hijack_win", "icon": "ransom"}
+      ]
+    },
+
+    "N01SE_Environment": {
+      "parent": "Noise",
+      "name": "Environment",
+      "items": [
+        {"type": "setting", "name": "firealarm_amount.N01SE", "prefKey": "firealarm_amount", "fallbackVal": 1, "size": "0.2kB", "min": 1, "max": 10, "description": "Amount of fire-alarms required to destroy Noise/Hijack.", "unlock": "noise_hijack_win", "icon": "tv"},
+        {"type": "setting", "name": "scrap_amount.N01SE", "prefKey": "scrap_amount", "fallbackVal": 24, "size": "0.2kB", "min": 1, "max": 50, "description": "Amount of scrap spawned during gameplay.", "unlock": "noise_hijack_win", "icon": "tv"}
+      ]
+    },
+
+    "N01SE_Behaviors": {
+      "parent": "Noise",
+      "name": "Behaviors",
+      "items": [
+        {"type": "setting", "name": "min_spawn_delay.N01SE", "prefKey": "min_spawn_sec_noise", "fallbackVal": 1, "size": "0.2kB", "min": 1, "max": 43200, "description": "Minimum delay (in seconds) for Noise/Hijack to spawn randomly.", "icon": "tv"},
+        {"type": "setting", "name": "max_spawn_delay.N01SE", "prefKey": "max_spawn_sec_noise", "fallbackVal": 60, "size": "0.2kB", "min": 5, "max": 86400, "description": "Maximum delay (in seconds) for Noise/Hijack to spawn randomly.", "icon": "tv"},
+        {"type": "setting", "name": "spawn_automatically.N01SE", "prefKey": "spawn_automatically_noise", "fallbackVal": "off", "size": "0.2kB", "description": "[OFF]: Spawn Noise/Hijack instantly on open. [ON,ONCE]: Spawn Noise/Hijack after random delay.", "icon": "tv"},
+        {"type": "setting", "name": "hijack_mode.R4NS0M", "prefKey": "hijack_mode", "fallbackVal": "off", "size": "0.2kB", "description": "Replaces the Noise with Hijack.", "unlock": "cd_collected", "icon": "tv"},
+        {"type": "setting", "name": "spawn_ransom.R4NS0M", "prefKey": "spawn_ransom_noise", "fallbackVal": "off", "size": "0.2kB", "description": "Ransom will randomly spawn.", "unlock": "cd_collected", "icon": "tv"},
+        {"type": "setting", "name": "ransom_spawn_rate.R4NS0M", "prefKey": "ransom_spawn_rate_noise", "fallbackVal": 25, "size": "0.2kB", "min": 1, "max": 100, "description": "Ransom spawn rate.", "unlock": "cd_collected", "icon": "tv"},
+        {"type": "setting", "name": "voice_acting.R4NS0M", "prefKey": "voice_acting", "fallbackVal": false, "size": "0.2kB", "description": "Toggle Ransom (Hijack) voice acting.", "unlock": "any_item_used_except_cd"}
+      ]
+    },
+
+    "SELF": {
+      "parent": "Root",
+      "name": ".SELF",
+      "items": [
+        {"type": "mainfolder", "name": "Halloween", "target": "SELF_HALLOWEEN", "icon": "glitch_vision_hw"},
+        {"type": "folder", "name": "???", "icon": "glitch", "deny": "FOCUS ON WHAT IS\nIMPORTANT, VESSEL."},
+        {"type": "readme", "name": "stats.json", "size": "0.2kB", "detail": "JSON Data 0.2kB", "view": "stats_vision", "prefKey": "halloween_stats_json"}
+      ]
+    },
+
+    "SELF_HALLOWEEN": {
+      "parent": "SELF",
+      "name": "Halloween",
+      "items": [
+        {"type": "folder", "name": "Behaviors", "target": "SELF_HALLOWEEN_Behaviors"},
+        {"type": "folder", "name": "Environment", "target": "SELF_HALLOWEEN_Environment"},
+        {"type": "app", "name": "main.exe", "size": "15MB", "detail": "Application 15MB", "prefKey": "halloween_main_exe", "action": "launch", "activity": "VisionHwActivity"},
+        {"type": "app", "name": "reset.exe", "size": "1.5MB", "action": "reset"}
+      ]
+    },
+
+    "SELF_HALLOWEEN_Behaviors": {
+      "parent": "SELF_HALLOWEEN",
+      "name": "Behaviors",
+      "items": [
+        {"type": "setting", "name": "required_amount.R4NS0M", "prefKey": "require_amount_vision_hw", "fallbackVal": 20, "size": "0.2kB", "min": 1, "max": 9999, "description": "Amount of coins required to pay Ransom.", "icon": "vision_hw", "unlock": "vision_hw_win"},
+        {"type": "setting", "name": "time_limit.R4NS0M", "prefKey": "start_time_sec_vision_hw", "fallbackVal": 90, "size": "0.2kB", "min": 5, "max": 90, "description": "Time to find coins before Ransom attacks (Seconds).", "icon": "vision_hw", "unlock": "vision_hw_win"},
+        {"type": "setting", "name": "spawn_automatically.R4NS0M", "prefKey": "spawn_automatically_vision_hw", "fallbackVal": "off", "size": "0.2kB", "description": "[OFF]: Spawn instantly on open. [ON,ONCE]: Spawn Ransom/A-90 after random delay.", "icon": "vision_hw", "unlock": "vision_hw_win"},
+        {"type": "setting", "name": "always_start.R4NS0M", "prefKey": "always_start_vision_hw", "fallbackVal": false, "size": "0.2kB", "description": "Ransom will always attack, even if you don't move.", "icon": "vision_hw", "unlock": "vision_hw_win"},
+        {"type": "setting", "name": "min_spawn_delay.R4NS0M", "prefKey": "min_spawn_sec_vision_hw", "fallbackVal": 1, "size": "0.2kB", "min": 1, "max": 43200, "description": "Minimum delay (in seconds) for Ransom/A-90 to spawn randomly.", "icon": "vision_hw", "unlock": "vision_hw_win"},
+        {"type": "setting", "name": "max_spawn_delay.R4NS0M", "prefKey": "max_spawn_sec_vision_hw", "fallbackVal": 60, "size": "0.2kB", "min": 5, "max": 86400, "description": "Maximum delay (in seconds) for Ransom/A-90 to spawn randomly.", "icon": "vision_hw", "unlock": "vision_hw_win"},
+        {"type": "setting", "name": "voice_acting.R4NS0M", "prefKey": "voice_acting", "fallbackVal": false, "size": "0.2kB", "description": "Toggle Ransom voice acting.", "unlock": "any_item_used_except_cd"}
+      ]
+    },
+
+    "SELF_HALLOWEEN_Environment": {
+      "parent": "SELF_HALLOWEEN",
+      "name": "Environment",
+      "items": [
+        {"type": "setting", "name": "candy_spawn_rate.R4NS0M", "prefKey": "candy_spawn_rate", "fallbackVal": 25, "size": "0.2kB", "min": 1, "max": 100, "description": "Coins spawn-rate during gameplay.", "icon": "vision_hw", "unlock": "vision_hw_win"},
+        {"type": "setting", "name": "candybag_chance.R4NS0M", "prefKey": "base_candybag_chance", "fallbackVal": 10.0, "size": "0.2kB", "min": 0, "max": 100, "description": "Chance to spawn a candybag during gameplay.", "icon": "vision_hw", "unlock": "vision_hw_win"}
+      ]
+    },
+
+    "Personal": {
+      "parent": "Root",
+      "items": [
+        {"type": "locked", "name": "SECRET.zip.R4NS0M", "size": "14.5MB"},
+        {"type": "locked", "name": "IMG_2201.img.R4NS0M", "size": "2.4MB"},
+        {"type": "locked", "name": "IMG_2202.img.R4NS0M", "size": "3.1MB"},
+        {"type": "locked", "name": "IMG_2203.img.R4NS0M", "size": "1.8MB"},
+        {"type": "locked", "name": "IMG_4320.img.R4NS0M", "size": "4.5MB"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "message_gameover": {
+    "msg": "Game over."
+  },
+  "msg_loading_ransom": {
+    "bg": "images/uis/message_bg_ransom.png",
+    "msg": "Loading..."
+  },
+  "msg_loading_noise": {
+    "bg": "images/uis/message_bg_noise.png",
+    "msg": "Loading..."
+  },
+  "msg_loading_vision": {
+    "bg": "images/uis/message_bg_glitch.png",
+    "msg": "Loading..."
+  },
+  "msg_lost_ransom": {
+    "bg": "images/uis/message_bg_ransom.png",
+    "img": "images/uis/message_img_ransom_stopsign.png",
+    "msg": "You didn't pay the Ransom.",
+    "msg_color": "#FFFFFF"
+  },
+  "msg_lost_a-90": {
+    "bg": "images/uis/message_bg_ransom.png",
+    "img": "images/uis/message_img_ransom_stopsign.png",
+    "msg": "You moved.",
+    "msg_color": "#FFFFFF"
+  },
+  "msg_bg_ransom": {
+    "bg": "images/uis/message_bg_ransom.png",
+    "img": "images/uis/message_img_ransom_stopsign.png",
+    "msg": "ENCRYPTING FILES...",
+    "msg_color": "#FFFFFF",
+    "desc": "Pay the RANSOM to stop the encryption.",
+    "desc_color": "#FE0000"
+  },
+  "msg_autospawn_ransom": {
+    "bg": "images/uis/message_bg_ransom.png",
+    "img": "images/uis/message_img_autospawn_tutorial_ransom.png",
+    "img_size": 2,
+    "msg": "Ransom will automatically spawn",
+    "msg_color": "#FFFFFF",
+    "desc": "You can minimize this app and use other apps. \nRansom will still randomly spawn on your screen.",
+    "desc_color": "#FE0000",
+    "btn": "images/uis/btn_1.png",
+    "btn_text": "STOP"
+  },
+  "msg_autospawn_a-90": {
+    "bg": "images/uis/message_bg_ransom.png",
+    "img": "images/uis/message_img_autospawn_tutorial_a-90.png",
+    "img_size": 2,
+    "msg": "A-90 will automatically spawn",
+    "msg_color": "#FFFFFF",
+    "desc": "You can minimize this app and use other apps. \nA-90 will still randomly spawn on your screen.",
+    "desc_color": "#FE0000",
+    "btn": "images/uis/btn_1.png",
+    "btn_text": "STOP"
+  },
+  "msg_autospawn_noise": {
+    "bg": "images/uis/message_bg_noise.png",
+    "img": "images/uis/message_img_autospawn_tutorial_noise.png",
+    "img_size": 2,
+    "msg": "Noise will automatically spawn",
+    "msg_color": "#FFFFFF",
+    "desc": "You can minimize this app and use other apps. \nNoise will still randomly spawn on your screen.",
+    "desc_color": "#0B1EFF",
+    "btn": "images/uis/btn_2.png",
+    "btn_text": "STOP"
+  },
+  "msg_autospawn_hijack": {
+    "bg": "images/uis/message_bg_ransom.png",
+    "img": "images/uis/message_img_autospawn_tutorial_hijack.png",
+    "img_size": 2,
+    "msg": "Hijack will automatically spawn",
+    "msg_color": "#FFFFFF",
+    "desc": "You can minimize this app and use other apps. \nHijack will still randomly spawn on your screen.",
+    "desc_color": "#FE0000",
+    "btn": "images/uis/btn_1.png",
+    "btn_text": "STOP"
+  },
+  "msg_autospawn_ransom_vision_hw": {
+    "bg": "images/uis/message_bg_ransom.png",
+    "img": "images/uis/message_img_autospawn_tutorial_ransom_vision_hw.png",
+    "img_size": 2,
+    "msg": "Ransom will automatically spawn",
+    "msg_color": "#FFFFFF",
+    "desc": "You can minimize this app and use other apps. \nRansom will still randomly spawn on your screen.",
+    "desc_color": "#FE0000",
+    "btn": "images/uis/btn_1.png",
+    "btn_text": "STOP"
+  },
+  "msg_perm_overlay_ransom": {
+    "bg": "images/uis/message_bg_ransom.png",
+    "img": "images/uis/message_img_overlayperm_tutorial_ransom.png",
+    "img_size": 2,
+    "msg": "Permission Needed",
+    "msg_color": "#FFFFFF",
+    "desc": "Please grant overlay permission and reopen the app.",
+    "desc_color": "#FE0000",
+    "btn": "images/uis/btn_1.png",
+    "btn_text": "GRANT"
+  },
+  "msg_perm_notif_ransom": {
+    "bg": "images/uis/message_bg_ransom.png",
+    "img": "images/uis/message_img_notificationperm_tutorial_ransom.png",
+    "img_size": 2,
+    "msg": "Permission Needed",
+    "msg_color": "#FFFFFF",
+    "desc": "Please grant notification permission and reopen the app.",
+    "desc_color": "#FE0000",
+    "btn": "images/uis/btn_1.png",
+    "btn_text": "GRANT"
+  },
+  "msg_shortcuts_ransom": {
+    "bg": "images/uis/message_bg_ransom.png",
+    "img": "images/uis/message_img_shortcuts_tutorial_ransom.png",
+    "img_size": 2,
+    "msg": "Add shortcuts to your home screen",
+    "msg_color": "#FFFFFF",
+    "desc": "Added required shortcuts to launch the game.",
+    "desc_color": "#FE0000",
+    "btn": "images/uis/btn_1.png",
+    "btn_text": "ADD",
+    "skip": "Skip for now"
+  },
+  "msg_perm_overlay_noise": {
+    "bg": "images/uis/message_bg_noise.png",
+    "img": "images/uis/message_img_overlayperm_tutorial_noise.png",
+    "img_size": 2,
+    "msg": "Permission Needed",
+    "msg_color": "#FFFFFF",
+    "desc": "Please grant overlay permission and reopen the app.",
+    "desc_color": "#0B1EFF",
+    "btn": "images/uis/btn_2.png",
+    "btn_text": "GRANT"
+  },
+  "msg_perm_notif_noise": {
+    "bg": "images/uis/message_bg_noise.png",
+    "img": "images/uis/message_img_notificationperm_tutorial_noise.png",
+    "img_size": 2,
+    "msg": "Permission Needed",
+    "msg_color": "#FFFFFF",
+    "desc": "Please grant notification permission and reopen the app.",
+    "desc_color": "#0B1EFF",
+    "btn": "images/uis/btn_2.png",
+    "btn_text": "GRANT"
+  },
+  "msg_shortcuts_noise": {
+    "bg": "images/uis/message_bg_noise.png",
+    "img": "images/uis/message_img_shortcuts_tutorial_noise.png",
+    "img_size": 2,
+    "msg": "Add shortcuts to your home screen",
+    "msg_color": "#FFFFFF",
+    "desc": "Added required shortcuts to launch the game.",
+    "desc_color": "#0B1EFF",
+    "btn": "images/uis/btn_2.png",
+    "btn_text": "ADD",
+    "skip": "Skip for now"
+  },
+  "msg_perm_overlay_vision": {
+    "bg": "images/uis/message_bg_vision.png",
+    "img": "images/uis/message_img_overlayperm_tutorial_vision.png",
+    "img_size": 2,
+    "msg": "Permission Needed",
+    "msg_color": "#0EF6F6",
+    "desc": "Please grant overlay permission and reopen the app.",
+    "desc_color": "#FF00FE",
+    "btn": "images/uis/btn_3.png",
+    "btn_text": "GRANT"
+  },
+  "msg_perm_notif_vision": {
+    "bg": "images/uis/message_bg_vision.png",
+    "img": "images/uis/message_img_notificationperm_tutorial_vision.png",
+    "img_size": 2,
+    "msg": "Permission Needed",
+    "msg_color": "#0EF6F6",
+    "desc": "Please grant notification permission and reopen the app.",
+    "desc_color": "#FF00FE",
+    "btn": "images/uis/btn_3.png",
+    "btn_text": "GRANT"
+  },
+  "msg_shortcuts_vision": {
+    "bg": "images/uis/message_bg_vision.png",
+    "img": "images/uis/message_img_shortcuts_tutorial_vision.png",
+    "img_size": 2,
+    "msg": "Add shortcuts to your home screen",
+    "msg_color": "#0EF6F6",
+    "desc": "Added required shortcuts to launch the game.",
+    "desc_color": "#FF00FE",
+    "btn": "images/uis/btn_3.png",
+    "btn_text": "ADD",
+    "skip": "Skip for now"
+  }
+}

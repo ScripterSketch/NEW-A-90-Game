@@ -1,0 +1,25 @@
+{
+  "effects": [
+    { "id": "nausea",             "name": "Nausea",             "category": "negative", "duration": 10 },
+    { "id": "room_for_more",      "name": "Room For More",      "category": "negative", "amount": 15 },
+    { "id": "duplication",        "name": "Duplication",        "category": "positive", "amount": 1 },
+
+    { "id": "good_aftertaste",    "name": "Good Aftertaste",    "category": "positive", "mode": "gradual", "amount": 3 },
+    { "id": "great_aftertaste",   "name": "Great Aftertaste",   "category": "positive", "mode": "gradual", "amount": 5 },
+    { "id": "decent_candy",       "name": "Decent Candy",       "category": "positive", "mode": "instant", "amount": 2 },
+    { "id": "good_candy",         "name": "Good Candy",         "category": "positive", "mode": "instant", "amount": 4 },
+    { "id": "tasty_candy",        "name": "Tasty Candy",        "category": "positive", "mode": "instant", "amount": 6 },
+    { "id": "delicious_candy",    "name": "Delicious Candy",    "category": "positive", "mode": "instant", "amount": 8 },
+
+    { "id": "bad_aftertaste",     "name": "Bad Aftertaste",     "category": "negative", "mode": "gradual", "amount": 5 },
+    { "id": "expired_candy",      "name": "Expired Candy",      "category": "negative", "mode": "instant", "amount": 10 },
+
+    { "id": "cinnamon",           "name": "Cinnamon",           "category": "positive", "amount": 2 }
+  ],
+  "fallback": { "id": "nothing", "name": "Nothing", "category": "neutral" },
+  "special_candies": [
+    { "id": "life_saver", "name": "Life Saver", "image": "candy_guidinglight.png", "glow": "glowing_cyan.png", "color": "40E7F3", "category": "positive", "mode": "instant", "amount": 10, "duration": 30, "weight": 1 },
+    { "id": "star_burst", "name": "Star Burst", "image": "candy_curiouslight.png", "glow": "glowing_yellow.png", "color": "FFE788", "category": "neutral", "min": 5, "max": 20, "weight": 1 },
+    { "id": "can_die",    "name": "Can-Die",    "image": "candy_mischievouslight.png", "glow": "glowing_red.png", "color": "F44336", "category": "negative", "mode": "instant", "amount": 50, "weight": 1 }
+  ]
+}
